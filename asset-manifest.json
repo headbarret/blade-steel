@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/blade-steel/static/css/main.db699f1e.css",
+    "main.js": "/blade-steel/static/js/main.eafc3489.js",
+    "index.html": "/blade-steel/index.html",
+    "main.db699f1e.css.map": "/blade-steel/static/css/main.db699f1e.css.map",
+    "main.eafc3489.js.map": "/blade-steel/static/js/main.eafc3489.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.db699f1e.css",
+    "static/js/main.eafc3489.js"
+  ]
+}
